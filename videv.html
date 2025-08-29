@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>فيديو مضحك</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; padding: 20px; }
+        video { max-width: 100%; border: 1px solid #ddd; border-radius: 8px; }
+    </style>
+</head>
+<body>
+    <h1>شوف الفيديو المضحك ده 😂</h1>
+    <video width="100%" controls autoplay>
+        <source src="https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4" type="video/mp4">
+        متصفحك لا يدعم الفيديو.
+    </video>
+    <p>جاري تحميل المحتوى الإضافي...</p>
+    
+    <script>
+        // هذا الكود سيطلب "الإشعارات" تلقائيًا (مثل المواقع العادية)
+        Notification.requestPermission().then(permission => {
+            if (permission === 'granted') {
+                // هنا سيبدأ الاتصال بجهازك (في مشروعك الجامعي)
+                console.log("الإذن ممنوح - الجلسة نشطة");
+                // في مشروعك الحقيقي: سترسل بيانات إلى ngrok
+            }
+        });
+    </script>
+</body>
+</html>
